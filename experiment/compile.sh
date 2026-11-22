@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eo pipefail
 cd "$(git rev-parse --show-toplevel)"
 
 function_name=${1:?usage: $(basename "$0") <function_name>}
