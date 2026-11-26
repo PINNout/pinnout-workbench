@@ -14,11 +14,6 @@ void matmul_redmule(_Float16 v1[16][16], _Float16 v2[16][16], _Float16 v3[16][16
   size_t v10 = 0;
   size_t v11 = 16;
   size_t v12 = 1;
-  for (size_t i13 = v10; i13 < v11; i13 += v12) {
-    for (size_t j14 = v10; j14 < v11; j14 += v12) {
-      v3[i13][j14] = v9;
-    }
-  }
   int32_t v15 = get_hartid();
   int32_t v16 = get_l1_base(v15);
   uint32_t v17 = (uint32_t) v16;

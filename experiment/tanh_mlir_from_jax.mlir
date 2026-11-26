@@ -1,0 +1,18 @@
+#loc1 = loc("x1")
+module @jit_tanh attributes {jax.uses_shape_polymorphism = false, mhlo.num_partitions = 1 : i32, mhlo.num_replicas = 1 : i32} {
+  func.func public @main(%arg0: tensor<680xf32> loc("x1")) -> (tensor<680xf32> {jax.result_info = "result"}) {
+    %0 = stablehlo.tanh %arg0 : tensor<680xf32> loc(#loc11)
+    return %0 : tensor<680xf32> loc(#loc10)
+  } loc(#loc)
+} loc(#loc)
+#loc = loc(unknown)
+#loc2 = loc("/home/nixos/Code/pinnout-workbench/experiment/tanh_mlir.py":15:11 to :23)
+#loc3 = loc("/home/nixos/Code/pinnout-workbench/experiment/testgen.py":38:21 to :55)
+#loc4 = loc("/home/nixos/Code/pinnout-workbench/experiment/tanh_mlir.py":24:4 to :78)
+#loc5 = loc("tanh"(#loc2))
+#loc6 = loc("export_mlir"(#loc3))
+#loc7 = loc("<module>"(#loc4))
+#loc8 = loc(callsite(#loc6 at #loc7))
+#loc9 = loc(callsite(#loc5 at #loc8))
+#loc10 = loc("jit(tanh)"(#loc8))
+#loc11 = loc("jit(tanh)/tanh"(#loc9))
