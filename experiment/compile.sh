@@ -19,10 +19,12 @@ tmp=$(mktemp)
 	| pinc-opt --mlir-print-ir-after-failure \
 		   --one-shot-bufferize="bufferize-function-boundaries buffer-alignment=0 function-boundary-type-conversion=identity-layout-map" \
 		   --buffer-results-to-out-params="modify-public-functions hoist-static-allocs" \
+		   --pinc-static-alloc \
 		   --convert-linalg-to-loops \
 		   --fold-memref-alias-ops \
 		   --affine-expand-index-ops \
 		   --lower-affine \
+		   --arith-expand \
 		   --canonicalize \
 		   --pinc-math-approx \
 		   --math-expand-ops="ops=fma,ceil" \

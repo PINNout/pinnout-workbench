@@ -53,11 +53,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1795728885,
-        "narHash": "sha256-FTWb3n2AAUJrD8WnIikeyD/JJHY9lGtAyj9Pkdg7cKE=",
+        "lastModified": 1796072779,
+        "narHash": "sha256-NGvHWw9C1qQqKpfU53DfiXHBU+rE3GeZfzx3sdbv9sY=",
         "owner": "pinnout",
         "repo": "pinc",
-        "rev": "d896172357596be031fd49489bc6262b6b127267",
+        "rev": "88c9674ed390ab77601f2f294f95ece6fc40cb99",
         "type": "github"
       },
       "original": {
