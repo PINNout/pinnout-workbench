@@ -51,7 +51,8 @@
       basePython = ps: [
         ps.numpy ps.prettytable ps.pyelftools ps.rich ps.six
         ps.pexpect ps.psutil ps.typing-extensions ps.pyyaml ps.protobuf
-        ps.jax
+        ps.jax ps.flax ps.optax ps.ml-collections ps.torch ps.matplotlib
+        ps.wandb ps.tabulate
       ];
 
       commonHook = ''
@@ -61,6 +62,7 @@ export NIX_ENFORCE_NO_NATIVE=0
 export EXTERNAL_TESTS_DIR="$(git rev-parse --show-toplevel)/experiment"
 unset OBJCOPY OBJDUMP
 export LLVM_INSTALL_DIR=${spatzLlvm}
+export PYTHONPATH="$(git rev-parse --show-toplevel)/pinnout-jaxpi''${PYTHONPATH:+:$PYTHONPATH}"
 "$(git rev-parse --show-toplevel)/scripts/setup_env.sh"
 '';
 
